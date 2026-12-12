@@ -1,110 +1,403 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Battle Blocks privacy policy by Level Studio, available in English and Brazilian Portuguese.">
-<title>Battle Blocks — Privacy Policy | Level Studio</title>
-<style>
-:root { color-scheme: light dark; --bg:#f4f6fa; --panel:#fff; --ink:#17263c; --muted:#53647c; --line:#dce3ee; --accent:#1558a5; --draft:#fff5df; --draft-ink:#754400; }
-@media(prefers-color-scheme:dark) { :root { --bg:#0a1324; --panel:#101d31; --ink:#e9eef8; --muted:#adbed4; --line:#2b3c55; --accent:#9acaff; --draft:#332719; --draft-ink:#ffdc9c; } }
-* { box-sizing:border-box; }
-body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
-.shell { max-width:800px; padding:1.5rem 1rem 3rem; margin:auto; }
-header { padding:.5rem 0 1.1rem; border-bottom:1px solid var(--line); margin-bottom:1.25rem; }
-.brand { font-weight:800; letter-spacing:.12em; font-size:.95rem; }
-fieldset { margin:0 0 1rem; padding:0; border:0; }
-legend { color:var(--muted); font-size:.85rem; margin-bottom:.35rem; padding:0; }
-/* Native radio inputs with visible keyboard focus; no JavaScript or tracking. */
-.lang-input { position:absolute; width:1px; height:1px; opacity:0; }
-.lang-label { display:inline-block; border:1px solid var(--line); padding:.4rem .8rem; margin:0 .3rem 1rem 0; border-radius:.4rem; cursor:pointer; font-weight:600; }
-#lang-en:checked + label, #lang-pt:checked + label { border-color:var(--accent); color:var(--accent); background:var(--panel); }
-.lang-input:focus-visible + label { outline:3px solid var(--accent); outline-offset:3px; }
-.policy { display:none; background:var(--panel); border:1px solid var(--line); border-radius:.7rem; padding:clamp(1rem,4vw,2.5rem); }
-#lang-en:checked ~ main #english, #lang-pt:checked ~ main #portuguese { display:block; }
-h1,h2 { line-height:1.25; } h1 { font-size:clamp(1.65rem,4.7vw,2.3rem); margin:.5rem 0 1.3rem; } h2 { margin:1.75em 0 .6em; font-size:1.18rem; } p { margin:.65em 0 1em; overflow-wrap:anywhere; }
-dl { border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:1rem 0; } dt { font-weight:650; } dd { margin:0 0 .55rem; overflow-wrap:anywhere; }
-a { color:var(--accent); text-underline-offset:.15em; overflow-wrap:anywhere; }
-.draft { color:var(--draft-ink); background:var(--draft); padding:.8rem 1rem; border-radius:.35rem; font-size:.9rem; }
-footer { padding:1.2rem 0; font-size:.85rem; color:var(--muted); }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Battle Blocks privacy policy by Level Studio, available in English and Brazilian Portuguese.">
+  <title>Battle Blocks — Privacy Policy | Level Studio</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f6fa;
+      --panel: #fff;
+      --ink: #17263c;
+      --muted: #53647c;
+      --line: #dce3ee;
+      --accent: #1558a5;
+    }
+
+    @media(prefers-color-scheme:dark) {
+      :root {
+        --bg: #0a1324;
+        --panel: #101d31;
+        --ink: #e9eef8;
+        --muted: #adbed4;
+        --line: #2b3c55;
+        --accent: #9acaff;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 1rem/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .shell {
+      max-width: 800px;
+      padding: 1.5rem 1rem 3rem;
+      margin: auto;
+    }
+
+    header {
+      padding: .5rem 0 1.1rem;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 1.25rem;
+    }
+
+    .brand {
+      font-weight: 800;
+      letter-spacing: .12em;
+      font-size: .95rem;
+    }
+
+    fieldset {
+      margin: 0 0 1rem;
+      padding: 0;
+      border: 0;
+    }
+
+    legend {
+      color: var(--muted);
+      font-size: .85rem;
+      margin-bottom: .35rem;
+      padding: 0;
+    }
+
+    /* Native radio inputs with visible keyboard focus; no JavaScript or tracking. */
+    .lang-input {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      opacity: 0;
+    }
+
+    .lang-label {
+      display: inline-block;
+      border: 1px solid var(--line);
+      padding: .4rem .8rem;
+      margin: 0 .3rem 1rem 0;
+      border-radius: .4rem;
+      cursor: pointer;
+      font-weight: 600;
+    }
+
+    #lang-en:checked+label,
+    #lang-pt:checked+label {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--panel);
+    }
+
+    .lang-input:focus-visible+label {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .policy {
+      display: none;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: .7rem;
+      padding: clamp(1rem, 4vw, 2.5rem);
+    }
+
+    #lang-en:checked~main #english,
+    #lang-pt:checked~main #portuguese {
+      display: block;
+    }
+
+    h1,
+    h2 {
+      line-height: 1.25;
+    }
+
+    h1 {
+      font-size: clamp(1.65rem, 4.7vw, 2.3rem);
+      margin: .5rem 0 1.3rem;
+    }
+
+    h2 {
+      margin: 1.75em 0 .6em;
+      font-size: 1.18rem;
+    }
+
+    p {
+      margin: .65em 0 1em;
+      overflow-wrap: anywhere;
+    }
+
+    dl {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      padding: 1rem 0;
+    }
+
+    dt {
+      font-weight: 650;
+    }
+
+    dd {
+      margin: 0 0 .55rem;
+      overflow-wrap: anywhere;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: .15em;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      padding: 1.2rem 0;
+      font-size: .85rem;
+      color: var(--muted);
+    }
+  </style>
 </head>
+
 <body>
-<div class="shell">
-<header><div class="brand">LEVEL STUDIO</div></header>
-<!-- Both language versions have identical scope. Update both before publishing. -->
-<div role="group" aria-label="Language / Idioma">
-<input class="lang-input" type="radio" name="language" id="lang-en" checked><label class="lang-label" for="lang-en" lang="en">English</label>
-<input class="lang-input" type="radio" name="language" id="lang-pt"><label class="lang-label" for="lang-pt" lang="pt-BR">Português (BR)</label>
-<main>
-<article class="policy" id="english" lang="en">
+  <div class="shell">
+    <header>
+      <div class="brand">LEVEL STUDIO</div>
+    </header>
+    <!-- Both language versions have identical scope. Update both before publishing. -->
+    <div role="group" aria-label="Language / Idioma">
+      <input class="lang-input" type="radio" name="language" id="lang-en" checked><label class="lang-label"
+        for="lang-en" lang="en">English</label>
+      <input class="lang-input" type="radio" name="language" id="lang-pt"><label class="lang-label" for="lang-pt"
+        lang="pt-BR">Português (BR)</label>
+      <main>
+        <article class="policy" id="english" lang="en">
 
-<p class="draft"><strong>PRE-PUBLICATION REVIEW — confirm the applicable Brazilian international transfer safeguards, recipients and effective date before commercial publication.</strong></p>
-<h1>Battle Blocks Privacy Policy</h1>
-<dl>
-  <dt>Developer</dt><dd>Level Studio</dd>
-  <dt>Data controller</dt><dd>Jorge Pereira de Oliveira</dd>
-  <dt>Privacy contact</dt><dd><a href="mailto:levelstudio.games@gmail.com">levelstudio.games@gmail.com</a></dd>
-  <dt>Effective date</dt><dd>December 12, 2026</dd>
-</dl>
-<h2>Data on your device</h2>
-<p>Battle Blocks is a game for Android. The game stores your current game, board, score, high score and tutorial, sound and control preferences in the app's storage. This lets you resume your game and keep your preferences. You can play without an account or an internet connection. Advertising and data transmission require connectivity.</p>
-<p>To delete this local data, clear Battle Blocks' app data in Android settings or uninstall the app. Clearing app data also deletes your local progress.</p>
-<h2>Scope</h2>
-<p>This policy applies to the edition of Battle Blocks that includes Google AdMob advertising and the optional Google Analytics for Firebase and Firebase Crashlytics services.</p>
-<h2>Advertising and privacy choices</h2>
-<p>Battle Blocks uses Google AdMob to display ads. Google's SDK may process IP addresses, approximate location inferred from the connection, interactions with the app and ads, diagnostics, and device or account identifiers. This data may be used to deliver and measure ads and prevent fraud. The game does not send the game session, board or saved game data to AdMob.</p>
-<p>Google User Messaging Platform (UMP) updates consent status, displays messages when required, and processes your choices and privacy signals to determine whether the game can request ads. You can review these choices under <strong>Ad privacy (Privacidade dos anúncios)</strong> in Settings when this option is required by the service. Where required by law, processing for ad personalization and the use of identifiers or local storage depend on consent. Fraud prevention, security and the management of privacy choices may rely on legitimate interests or compliance with legal obligations, where applicable. Refusing personalization does not prevent access to the game; non-personalized or limited ads may be provided where permitted.</p>
-<h2>Game statistics</h2>
-<p>The <strong>Game statistics (Estatísticas de jogo)</strong> option is off by default. When authorized, Analytics may send information about app launches and usage, as well as tutorial, game session, assistance, second-chance, high-score and advertising events. Events include metrics such as score, active play duration and the total number of moves or cleared regions. The SDK may process installation identifiers, app version, technical device information and approximate location inferred from IP addresses. With your consent, we use this information to analyze how the game works and how it is used. The implementation keeps Analytics advertising personalization signals disabled.</p>
-<h2>Crash reports</h2>
-<p>The <strong>Crash reports (Relatórios de falhas)</strong> option is also off by default. With valid consent, Crashlytics may receive stack traces, diagnostics, version information, technical device information and installation identifiers to investigate crashes. If game statistics are authorized, reports may include events for context. A report may be stored temporarily on your device until the app next opens and determines whether it can be sent. The game does not add saved games, board contents or ad receipts to crash reports.</p>
-<h2>Withdrawal of consent, retention and sharing</h2>
-<p>You can change <strong>Game statistics</strong> and <strong>Crash reports</strong> independently in Settings. Withdrawing consent affects future collection and does not automatically delete data already sent. Pending reports without valid consent are discarded during the next evaluation. A transmission already in progress may finish.</p>
-<p>The services described above are operated by Google. The Analytics property is configured to retain user-level and event-level data for two months, without resetting the user retention period upon new activity. Standard aggregated reports follow separate rules. Crashlytics retains crash stack traces, minidumps and associated identifiers for 90 days before beginning removal. AdMob and UMP follow Google's retention periods, which vary by purpose and legal obligations. See <a href="https://policies.google.com/technologies/retention?hl=en">Google's data retention policy</a>. To request deletion of transmitted data, use the privacy contact above; we will assess identifiable data and the deletion mechanisms available for each service. You can also reset or delete the advertising identifier in Android settings, where available.</p>
-<p>Google may process data outside Brazil, including in the United States. International transfers must comply with the mechanisms provided for by applicable law, including Brazil's LGPD and CD/ANPD Resolution No. 19/2024. <a href="https://business.safety.google/controllerterms/">Google's Controller Data Protection Terms</a> provide for Brazilian contractual clauses for transfers to which they apply. AdMob advertising and consent management may involve Google and advertising technology providers identified in the consent message, where applicable. Analytics is subject to the <a href="https://business.safety.google/adsprocessorterms/">Google Ads Data Processing Terms</a> where applicable. Crashlytics may use Google and its subprocessors on global infrastructure for crash diagnosis. The relevant data categories, purposes and retention periods are described above. Google describes its transfer safeguards in its <a href="https://policies.google.com/privacy/frameworks?hl=en">data transfer frameworks</a>. You may contact us for information about applicable safeguards, recipients and copies of contractual clauses where required. See <a href="https://business.safety.google/intl/pt-BR/lgpd/">Google's data protection terms for advertising</a> and the <a href="https://firebase.google.com/terms/data-processing-terms">Firebase data processing and security terms</a>.</p>
-<p>Learn more: <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses data from partner apps</a>, <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDK data disclosure</a>, and <a href="https://firebase.google.com/docs/android/play-data-disclosure">Firebase Android data disclosure</a>.</p>
-<h2>Contact and your rights</h2>
-<p>Use the contact above for questions and requests about the personal data processed, including access, correction and deletion where applicable. We use the information you send us to respond to and follow up on your request. Support records will be retained for up to 12 months after a request is closed, unless retention is necessary to comply with a legal obligation or exercise legal rights. Access will be restricted to the person responsible for support, with two-factor authentication on the contact account. Deletion requests will be assessed through the same channel. You may also request information about sharing, withdraw consent and lodge a complaint with the competent data protection authority, including <a href="https://www.gov.br/anpd/pt-br">ANPD</a> in Brazil.</p>
-<h2>This page</h2>
-<p>This page does not use scripts, tracking cookies or analytics tools installed by Level Studio. When hosted on GitHub Pages, GitHub logs visitors' IP addresses for security purposes. Once the game is published on Google Play, the current version of this policy will also be available at the address listed in the store. See <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</p>
+          <h1>Battle Blocks Privacy Policy</h1>
+          <dl>
+            <dt>Developer</dt>
+            <dd>Level Studio</dd>
+            <dt>Data controller</dt>
+            <dd>Jorge Pereira de Oliveira</dd>
+            <dt>Privacy contact</dt>
+            <dd><a href="mailto:levelstudio.games@gmail.com">levelstudio.games@gmail.com</a></dd>
+            <dt>Effective date</dt>
+            <dd>December 12, 2026</dd>
+          </dl>
+          <h2>Data on your device</h2>
+          <p>Battle Blocks is a game for Android. The game stores your current game, board, score, high score and
+            tutorial, sound and control preferences in the app's storage. This lets you resume your game and keep your
+            preferences. You can play without an account or an internet connection. Advertising and data transmission
+            require connectivity.</p>
+          <p>To delete this local data, clear Battle Blocks' app data in Android settings or uninstall the app. Clearing
+            app data also deletes your local progress.</p>
+          <h2>Scope</h2>
+          <p>This policy applies to the edition of Battle Blocks that includes Google AdMob advertising and the optional
+            Google Analytics for Firebase and Firebase Crashlytics services.</p>
+          <h2>Advertising and privacy choices</h2>
+          <p>Battle Blocks uses Google AdMob to display ads. Google's SDK may process IP addresses, approximate location
+            inferred from the connection, interactions with the app and ads, diagnostics, and device or account
+            identifiers. This data may be used to deliver and measure ads and prevent fraud. The game does not send the
+            game session, board or saved game data to AdMob.</p>
+          <p>Google User Messaging Platform (UMP) updates consent status, displays messages when required, and processes
+            your choices and privacy signals to determine whether the game can request ads. You can review these choices
+            under <strong>Ad privacy (Privacidade dos anúncios)</strong> in Settings when this option is required by the
+            service. Where required by law, processing for ad personalization and the use of identifiers or local
+            storage depend on consent. Fraud prevention, security and the management of privacy choices may rely on
+            legitimate interests or compliance with legal obligations, where applicable. Refusing personalization does
+            not prevent access to the game; non-personalized or limited ads may be provided where permitted.</p>
+          <h2>Game statistics</h2>
+          <p>The <strong>Game statistics (Estatísticas de jogo)</strong> option is off by default. When authorized,
+            Analytics may send information about app launches and usage, as well as tutorial, game session, assistance,
+            second-chance, high-score and advertising events. Events include metrics such as score, active play duration
+            and the total number of moves or cleared regions. The SDK may process installation identifiers, app version,
+            technical device information and approximate location inferred from IP addresses. With your consent, we use
+            this information to analyze how the game works and how it is used. The implementation keeps Analytics
+            advertising personalization signals disabled.</p>
+          <h2>Crash reports</h2>
+          <p>The <strong>Crash reports (Relatórios de falhas)</strong> option is also off by default. With valid
+            consent, Crashlytics may receive stack traces, diagnostics, version information, technical device
+            information and installation identifiers to investigate crashes. If game statistics are authorized, reports
+            may include events for context. A report may be stored temporarily on your device until the app next opens
+            and determines whether it can be sent. The game does not add saved games, board contents or ad receipts to
+            crash reports.</p>
+          <h2>Withdrawal of consent, retention and sharing</h2>
+          <p>You can change <strong>Game statistics</strong> and <strong>Crash reports</strong> independently in
+            Settings. Withdrawing consent affects future collection and does not automatically delete data already sent.
+            Pending reports without valid consent are discarded during the next evaluation. A transmission already in
+            progress may finish.</p>
+          <p>The services described above are operated by Google. The Analytics property is configured to retain
+            user-level and event-level data for two months, without resetting the user retention period upon new
+            activity. Standard aggregated reports follow separate rules. Crashlytics retains crash stack traces,
+            minidumps and associated identifiers for 90 days before beginning removal. AdMob and UMP follow Google's
+            retention periods, which vary by purpose and legal obligations. See <a
+              href="https://policies.google.com/technologies/retention?hl=en">Google's data retention policy</a>. To
+            request deletion of transmitted data, use the privacy contact above; we will assess identifiable data and
+            the deletion mechanisms available for each service. You can also reset or delete the advertising identifier
+            in Android settings, where available.</p>
+          <h2>International data processing</h2>
+          <p>When an authorized service is used, data described above may be sent over the internet by its SDK to Google
+            systems outside Brazil, including in the United States, and processed in other countries where Google or its
+            service providers operate. Advertising and consent management may also involve the advertising technology
+            providers identified in the consent message. The purposes and retention periods are described in the
+            preceding sections. Level Studio is responsible for its choices about the use of these services and for
+            handling privacy requests; Google processes data under its applicable service terms and, where it acts as a
+            controller, its own privacy policies.</p>
+          <p>Google publishes <a href="https://business.safety.google/intl/pt-BR/lgpd/">data protection terms for AdMob
+              and Analytics</a>, including <a
+              href="https://business.safety.google/controllerterms/">controller-to-controller terms with Brazilian
+              standard contractual clauses</a> for transfers they cover. Analytics is also covered by the <a
+              href="https://business.safety.google/adsprocessorterms/">Google Ads Data Processing Terms</a> where
+            applicable. Crashlytics is covered by the <a
+              href="https://firebase.google.com/terms/data-processing-terms">Firebase Data Processing and Security
+              Terms</a>, which describe security measures and international processing. Google also publishes its <a
+              href="https://policies.google.com/privacy/frameworks?hl=en">data transfer frameworks</a>. These documents
+            describe safeguards within their respective scope; a single transfer mechanism does not necessarily apply to
+            every service or country. You may contact us for information about recipients, applicable safeguards and
+            copies of contractual clauses when required by law. International transfers subject to Brazilian law must
+            comply with the LGPD and <a
+              href="https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024">CD/ANPD
+              Resolution No. 19/2024</a>.</p>
+          <p>Learn more: <a href="https://policies.google.com/technologies/partner-sites?hl=en">How Google uses data
+              from partner apps</a>, <a
+              href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDK data
+              disclosure</a>, and <a href="https://firebase.google.com/docs/android/play-data-disclosure">Firebase
+              Android data disclosure</a>.</p>
+          <h2>Contact and your rights</h2>
+          <p>Use the contact above for questions and requests about the personal data processed, including access,
+            correction and deletion where applicable. We use the information you send us to respond to and follow up on
+            your request. Support records will be retained for up to 12 months after a request is closed, unless
+            retention is necessary to comply with a legal obligation or exercise legal rights. Access will be restricted
+            to the person responsible for support, with two-factor authentication on the contact account. Deletion
+            requests will be assessed through the same channel. You may also request information about sharing, withdraw
+            consent and lodge a complaint with the competent data protection authority, including <a
+              href="https://www.gov.br/anpd/pt-br">ANPD</a> in Brazil.</p>
+          <h2>This page</h2>
+          <p>This page does not use scripts, tracking cookies or analytics tools installed by Level Studio. GitHub Pages
+            hosts this page and GitHub logs visitors' IP addresses for security purposes. Once the game is published on
+            Google Play, the current version of this policy will also be available at the address listed in the store.
+            See <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's
+              privacy statement</a>.</p>
 
-</article>
-<article class="policy" id="portuguese" lang="pt-BR">
-<!-- Revisão pendente: garantias de transferência internacional, destinatários e vigência efetiva. -->
-<p class="draft"><strong>REVISÃO PRÉ-PUBLICAÇÃO — confirmar as garantias brasileiras de transferência internacional aplicáveis, os destinatários e a vigência antes da publicação comercial.</strong></p>
-<h1>Política de Privacidade do Battle Blocks</h1>
-<dl>
-<dt>Desenvolvedor</dt><dd>Level Studio</dd>
-<dt>Responsável pelo tratamento</dt><dd>Jorge Pereira de Oliveira</dd>
-<dt>Contato de privacidade</dt><dd><a href="mailto:levelstudio.games@gmail.com">levelstudio.games@gmail.com</a></dd>
-<dt>Vigência</dt><dd>12 de dezembro de 2026</dd>
-</dl>
-<h2>Dados no dispositivo</h2>
-<p>O Battle Blocks é um jogo para Android. O jogo guarda a partida em andamento, o tabuleiro, a pontuação, o recorde e as preferências de tutorial, som e controles no armazenamento do aplicativo. Isso permite continuar a partida e manter suas escolhas. O jogo funciona sem conta e permite jogar sem conexão. A publicidade e os envios de dados dependem de conectividade.</p>
-<p>Para excluir esses dados locais, limpe os dados do Battle Blocks nas configurações do Android ou desinstale o aplicativo. Limpar os dados apaga também seu progresso local.</p>
-<h2>Escopo</h2>
-<p>Esta política se aplica à edição do Battle Blocks que inclui anúncios Google AdMob e os serviços opcionais Google Analytics para Firebase e Firebase Crashlytics.</p>
-<h2>Anúncios e escolhas de privacidade</h2>
-<p>O Battle Blocks usa o Google AdMob para exibir anúncios. O SDK do Google pode tratar endereço IP, localização aproximada estimada a partir da conexão, interações com o app e anúncios, diagnósticos e identificadores de dispositivo ou conta. Esses dados podem ser usados para disponibilizar e medir anúncios e prevenir fraude. O jogo mantém a partida, o tabuleiro e o save fora dos dados enviados ao AdMob.</p>
-<p>O Google User Messaging Platform (UMP) atualiza o estado de consentimento, apresenta mensagens quando necessário e trata suas escolhas e sinais de privacidade para indicar se o jogo pode solicitar anúncios. Você pode revisar essas escolhas em <strong>Privacidade dos anúncios</strong> nas configurações, quando essa opção é exigida pelo serviço. Quando exigido pela legislação, o tratamento para personalização de anúncios e o uso de identificadores ou armazenamento local dependem de consentimento. A prevenção de fraude, a segurança e a gestão de escolhas de privacidade podem se apoiar em interesse legítimo ou cumprimento de obrigação legal, quando aplicáveis. A recusa da personalização não impede o acesso ao jogo; anúncios não personalizados ou limitados podem ser oferecidos quando permitidos.</p>
-<h2>Estatísticas de jogo</h2>
-<p>A opção <strong>Estatísticas de jogo</strong> começa desligada. Quando autorizada, o Analytics pode enviar informações sobre abertura e uso do app e eventos de tutorial, partidas, assistência, segunda chance, recordes e anúncios. Os eventos incluem indicadores como pontuação, duração ativa e total de jogadas ou regiões limpas. O SDK pode tratar identificadores de instalação, versão do app, informações técnicas do dispositivo e localização aproximada estimada por IP. Usamos essas informações, mediante consentimento, para analisar o funcionamento e o uso do jogo. A implementação mantém desativados os sinais de personalização publicitária do Analytics.</p>
-<h2>Relatórios de falhas</h2>
-<p>A opção <strong>Relatórios de falhas</strong> também começa desligada. Com autorização vigente, o Crashlytics pode receber rastros de execução, diagnósticos, versão, informações técnicas do dispositivo e identificadores da instalação para investigar falhas, mediante consentimento. Se as estatísticas estiverem autorizadas, os relatórios podem incluir eventos como contexto. Um relatório pode ficar temporariamente no dispositivo antes da avaliação de envio na próxima abertura. O jogo não adiciona saves, conteúdo do tabuleiro ou recibos de anúncio aos relatórios.</p>
-<h2>Revogação, retenção e compartilhamento</h2>
-<p>Você pode alterar <strong>Estatísticas de jogo</strong> e <strong>Relatórios de falhas</strong> separadamente nas configurações. A revogação afeta a coleta futura e não apaga automaticamente dados já enviados. Relatórios pendentes sem autorização vigente são descartados na avaliação seguinte. Um envio já iniciado pode terminar.</p>
-<p>Os serviços acima são operados pelo Google. A propriedade do Analytics está configurada para reter dados de usuários e eventos por dois meses, sem reiniciar o prazo dos dados de usuário a cada nova atividade. Relatórios padrão agregados seguem regras próprias. O Crashlytics conserva rastros de falhas, minidumps e identificadores associados por 90 dias antes de iniciar a remoção. O AdMob e o UMP seguem os prazos de retenção do Google, que variam de acordo com a finalidade e as obrigações legais. Consulte a <a href="https://policies.google.com/technologies/retention?hl=pt-BR">política de retenção do Google</a>. Para solicitar exclusão de dados enviados, use o contato de privacidade; avaliaremos os dados identificáveis e os mecanismos de exclusão disponíveis em cada serviço. Você também pode redefinir ou excluir o identificador de publicidade pelas configurações do Android, quando disponível.</p>
-<p>O Google pode processar dados fora do Brasil, inclusive nos Estados Unidos. As transferências internacionais devem observar os mecanismos previstos na legislação aplicável, incluindo a LGPD e a Resolução CD/ANPD nº 19/2024. Os <a href="https://business.safety.google/controllerterms/">termos de proteção de dados entre controladores do Google</a> preveem cláusulas contratuais brasileiras para as transferências a que se aplicam. A publicidade e a gestão de consentimento podem envolver o Google e os fornecedores de tecnologia de anúncios identificados na mensagem de consentimento, quando aplicável. O Analytics está sujeito aos <a href="https://business.safety.google/adsprocessorterms/">termos de tratamento de dados do Google Ads</a>, quando aplicáveis. O Crashlytics pode utilizar o Google e seus suboperadores em infraestrutura global para diagnóstico de falhas. As categorias de dados, finalidades e prazos de retenção estão descritos acima. O Google descreve suas salvaguardas nos <a href="https://policies.google.com/privacy/frameworks?hl=pt-BR">mecanismos de transferência de dados</a>. Você pode solicitar informações sobre as garantias aplicáveis, destinatários e cópias das cláusulas contratuais, quando exigido. Consulte os <a href="https://business.safety.google/intl/pt-BR/lgpd/">termos de proteção de dados do Google para publicidade</a> e os <a href="https://firebase.google.com/terms/data-processing-terms">termos de tratamento e segurança do Firebase</a>.</p>
-<p>Saiba mais em <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR">Como o Google usa dados de apps parceiros</a>, <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">dados do SDK de anúncios</a> e <a href="https://firebase.google.com/docs/android/play-data-disclosure">dados do Firebase no Android</a>.</p>
-<h2>Contato e seus direitos</h2>
-<p>Use o contato acima para enviar dúvidas e pedidos sobre os dados pessoais tratados, incluindo acesso, correção e exclusão quando aplicáveis. Usamos as informações que você nos enviar para responder e acompanhar a solicitação. Os registros de atendimento serão mantidos por até 12 meses após o encerramento da solicitação, salvo necessidade de conservação por obrigação legal ou exercício regular de direitos. O acesso será restrito ao responsável pelo atendimento, com autenticação em dois fatores na conta de contato. Pedidos de exclusão serão avaliados pelo mesmo canal. Você pode também solicitar informações sobre compartilhamento, revogar consentimento e apresentar reclamação à autoridade de proteção de dados competente, inclusive a <a href="https://www.gov.br/anpd/pt-br">ANPD</a> no Brasil.</p>
-<h2>Esta página</h2>
-<p>Esta página não usa scripts, cookies de rastreamento ou ferramentas de análise instaladas pelo Level Studio. Na hospedagem pelo GitHub Pages, o GitHub registra endereços IP de visitantes para segurança. Quando o jogo estiver publicado na Google Play, a versão vigente desta política ficará disponível também pelo endereço informado na loja. <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Privacidade do GitHub</a>.</p>
-</article>
-</main>
-</div>
-<footer>© 2026 Level Studio · <a href="mailto:levelstudio.games@gmail.com">levelstudio.games@gmail.com</a></footer>
-</div>
+        </article>
+        <article class="policy" id="portuguese" lang="pt-BR">
+          <h1>Política de Privacidade do Battle Blocks</h1>
+          <dl>
+            <dt>Desenvolvedor</dt>
+            <dd>Level Studio</dd>
+            <dt>Responsável pelo tratamento</dt>
+            <dd>Jorge Pereira de Oliveira</dd>
+            <dt>Contato de privacidade</dt>
+            <dd><a href="mailto:levelstudio.games@gmail.com">levelstudio.games@gmail.com</a></dd>
+            <dt>Vigência</dt>
+            <dd>12 de dezembro de 2026</dd>
+          </dl>
+          <h2>Dados no dispositivo</h2>
+          <p>O Battle Blocks é um jogo para Android. O jogo guarda a partida em andamento, o tabuleiro, a pontuação, o
+            recorde e as preferências de tutorial, som e controles no armazenamento do aplicativo. Isso permite
+            continuar a partida e manter suas escolhas. O jogo funciona sem conta e permite jogar sem conexão. A
+            publicidade e os envios de dados dependem de conectividade.</p>
+          <p>Para excluir esses dados locais, limpe os dados do Battle Blocks nas configurações do Android ou desinstale
+            o aplicativo. Limpar os dados apaga também seu progresso local.</p>
+          <h2>Escopo</h2>
+          <p>Esta política se aplica à edição do Battle Blocks que inclui anúncios Google AdMob e os serviços opcionais
+            Google Analytics para Firebase e Firebase Crashlytics.</p>
+          <h2>Anúncios e escolhas de privacidade</h2>
+          <p>O Battle Blocks usa o Google AdMob para exibir anúncios. O SDK do Google pode tratar endereço IP,
+            localização aproximada estimada a partir da conexão, interações com o app e anúncios, diagnósticos e
+            identificadores de dispositivo ou conta. Esses dados podem ser usados para disponibilizar e medir anúncios e
+            prevenir fraude. O jogo mantém a partida, o tabuleiro e o save fora dos dados enviados ao AdMob.</p>
+          <p>O Google User Messaging Platform (UMP) atualiza o estado de consentimento, apresenta mensagens quando
+            necessário e trata suas escolhas e sinais de privacidade para indicar se o jogo pode solicitar anúncios.
+            Você pode revisar essas escolhas em <strong>Privacidade dos anúncios</strong> nas configurações, quando essa
+            opção é exigida pelo serviço. Quando exigido pela legislação, o tratamento para personalização de anúncios e
+            o uso de identificadores ou armazenamento local dependem de consentimento. A prevenção de fraude, a
+            segurança e a gestão de escolhas de privacidade podem se apoiar em interesse legítimo ou cumprimento de
+            obrigação legal, quando aplicáveis. A recusa da personalização não impede o acesso ao jogo; anúncios não
+            personalizados ou limitados podem ser oferecidos quando permitidos.</p>
+          <h2>Estatísticas de jogo</h2>
+          <p>A opção <strong>Estatísticas de jogo</strong> começa desligada. Quando autorizada, o Analytics pode enviar
+            informações sobre abertura e uso do app e eventos de tutorial, partidas, assistência, segunda chance,
+            recordes e anúncios. Os eventos incluem indicadores como pontuação, duração ativa e total de jogadas ou
+            regiões limpas. O SDK pode tratar identificadores de instalação, versão do app, informações técnicas do
+            dispositivo e localização aproximada estimada por IP. Usamos essas informações, mediante consentimento, para
+            analisar o funcionamento e o uso do jogo. A implementação mantém desativados os sinais de personalização
+            publicitária do Analytics.</p>
+          <h2>Relatórios de falhas</h2>
+          <p>A opção <strong>Relatórios de falhas</strong> também começa desligada. Com autorização vigente, o
+            Crashlytics pode receber rastros de execução, diagnósticos, versão, informações técnicas do dispositivo e
+            identificadores da instalação para investigar falhas, mediante consentimento. Se as estatísticas estiverem
+            autorizadas, os relatórios podem incluir eventos como contexto. Um relatório pode ficar temporariamente no
+            dispositivo antes da avaliação de envio na próxima abertura. O jogo não adiciona saves, conteúdo do
+            tabuleiro ou recibos de anúncio aos relatórios.</p>
+          <h2>Revogação, retenção e compartilhamento</h2>
+          <p>Você pode alterar <strong>Estatísticas de jogo</strong> e <strong>Relatórios de falhas</strong>
+            separadamente nas configurações. A revogação afeta a coleta futura e não apaga automaticamente dados já
+            enviados. Relatórios pendentes sem autorização vigente são descartados na avaliação seguinte. Um envio já
+            iniciado pode terminar.</p>
+          <p>Os serviços acima são operados pelo Google. A propriedade do Analytics está configurada para reter dados de
+            usuários e eventos por dois meses, sem reiniciar o prazo dos dados de usuário a cada nova atividade.
+            Relatórios padrão agregados seguem regras próprias. O Crashlytics conserva rastros de falhas, minidumps e
+            identificadores associados por 90 dias antes de iniciar a remoção. O AdMob e o UMP seguem os prazos de
+            retenção do Google, que variam de acordo com a finalidade e as obrigações legais. Consulte a <a
+              href="https://policies.google.com/technologies/retention?hl=pt-BR">política de retenção do Google</a>.
+            Para solicitar exclusão de dados enviados, use o contato de privacidade; avaliaremos os dados identificáveis
+            e os mecanismos de exclusão disponíveis em cada serviço. Você também pode redefinir ou excluir o
+            identificador de publicidade pelas configurações do Android, quando disponível.</p>
+          <h2>Tratamento internacional de dados</h2>
+          <p>Quando um serviço autorizado é utilizado, os dados descritos acima podem ser enviados pela internet por seu
+            SDK aos sistemas do Google fora do Brasil, inclusive nos Estados Unidos, e tratados em outros países onde o
+            Google ou seus prestadores de serviços atuam. A publicidade e a gestão de consentimento também podem
+            envolver os fornecedores de tecnologia de anúncios identificados na mensagem de consentimento. As
+            finalidades e os prazos de retenção estão descritos nas seções anteriores. A Level Studio é responsável
+            pelas escolhas sobre o uso desses serviços e pelo atendimento de pedidos de privacidade; o Google trata
+            dados conforme os termos aplicáveis de cada serviço e, quando atua como controlador, suas próprias políticas
+            de privacidade.</p>
+          <p>O Google publica <a href="https://business.safety.google/intl/pt-BR/lgpd/">termos de proteção de dados para
+              AdMob e Analytics</a>, incluindo <a href="https://business.safety.google/controllerterms/">termos entre
+              controladores com cláusulas-padrão contratuais brasileiras</a> para as transferências que abrangem. O
+            Analytics também está sujeito aos <a href="https://business.safety.google/adsprocessorterms/">termos de
+              tratamento de dados do Google Ads</a>, quando aplicáveis. O Crashlytics é abrangido pelos <a
+              href="https://firebase.google.com/terms/data-processing-terms">termos de tratamento e segurança do
+              Firebase</a>, que descrevem medidas de segurança e o tratamento internacional. O Google também publica
+            seus <a href="https://policies.google.com/privacy/frameworks?hl=pt-BR">mecanismos de transferência de
+              dados</a>. Esses documentos descrevem garantias em seus respectivos escopos; um único mecanismo de
+            transferência não se aplica necessariamente a todos os serviços ou países. Você pode entrar em contato para
+            obter informações sobre destinatários, garantias aplicáveis e cópias das cláusulas contratuais quando
+            exigido por lei. As transferências internacionais sujeitas à legislação brasileira devem observar a LGPD e a
+            <a
+              href="https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional/atos-normativos/regulamentacoes_anpd/resolucao-cd-anpd-no-19-de-23-de-agosto-de-2024">Resolução
+              CD/ANPD nº 19/2024</a>.</p>
+          <p>Saiba mais em <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR">Como o Google usa
+              dados de apps parceiros</a>, <a
+              href="https://developers.google.com/admob/android/privacy/play-data-disclosure">dados do SDK de
+              anúncios</a> e <a href="https://firebase.google.com/docs/android/play-data-disclosure">dados do Firebase
+              no Android</a>.</p>
+          <h2>Contato e seus direitos</h2>
+          <p>Use o contato acima para enviar dúvidas e pedidos sobre os dados pessoais tratados, incluindo acesso,
+            correção e exclusão quando aplicáveis. Usamos as informações que você nos enviar para responder e acompanhar
+            a solicitação. Os registros de atendimento serão mantidos por até 12 meses após o encerramento da
+            solicitação, salvo necessidade de conservação por obrigação legal ou exercício regular de direitos. O acesso
+            será restrito ao responsável pelo atendimento, com autenticação em dois fatores na conta de contato. Pedidos
+            de exclusão serão avaliados pelo mesmo canal. Você pode também solicitar informações sobre compartilhamento,
+            revogar consentimento e apresentar reclamação à autoridade de proteção de dados competente, inclusive a <a
+              href="https://www.gov.br/anpd/pt-br">ANPD</a> no Brasil.</p>
+          <h2>Esta página</h2>
+          <p>Esta página não usa scripts, cookies de rastreamento ou ferramentas de análise instaladas pelo Level
+            Studio. Esta página é hospedada pelo GitHub Pages, e o GitHub registra endereços IP de visitantes para
+            segurança. Quando o jogo estiver publicado na Google Play, a versão vigente desta política ficará disponível
+            também pelo endereço informado na loja. <a
+              href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Privacidade
+              do GitHub</a>.</p>
+        </article>
+      </main>
+    </div>
+    <footer>© 2026 Level Studio · <a href="mailto:levelstudio.games@gmail.com">levelstudio.games@gmail.com</a></footer>
+  </div>
 </body>
+
 </html>
